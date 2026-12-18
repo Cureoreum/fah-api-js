@@ -232,7 +232,7 @@ Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
 
 - **Folding@home API** - [foldingathome.org](https://foldingathome.org/)
 - **OpenAPI Specification v2.0.0** - Based on [Folding@home Public API](https://api.foldingathome.org/)
-- **Author** - Triii Technologies LLC / Cureoreum
+- **Author** - Cureoreum.com
 
 ## Acknowledgments
 
